@@ -109,21 +109,19 @@ export default function AdmissionsPage() {
               Limited seats available across all classes. Apply early and give your
               child a place where they&apos;ll grow, belong, and thrive.
             </p>
-           <a
-  href="#apply"
-  className="inline-block bg-yellow-400 text-gray-900 px-8 py-3.5 font-bold rounded-lg hover:bg-yellow-300 transition text-sm md:text-base"
->
-  Apply Now →
-</a>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <a
+                href="#apply"
+                className="inline-block bg-yellow-400 text-gray-900 px-8 py-3.5 font-bold rounded-lg hover:bg-yellow-300 transition text-sm md:text-base"
+              >
                 Apply Now →
               </a>
-              {/* ✅ Fix 2 — <a tag missing */}
               <a
-  href="tel:+919876543210"
-  className="inline-block border border-white/30 text-white px-8 py-3.5 font-medium rounded-lg hover:bg-white/10 transition text-sm md:text-base"
->
-  Call Admissions Desk
-</a>
+                href="tel:+919876543210"
+                className="inline-block border border-white/30 text-white px-8 py-3.5 font-medium rounded-lg hover:bg-white/10 transition text-sm md:text-base"
+              >
+                Call Admissions Desk
+              </a>
             </div>
           </div>
         </section>
@@ -191,8 +189,7 @@ export default function AdmissionsPage() {
                       <td className="px-6 py-4 text-gray-500">{age}</td>
                       <td className="px-6 py-4 text-gray-700">{seats}</td>
                       <td className="px-6 py-4 text-right">
-                        {/* ✅ Fix 3 — <a tag missing */}
-                        
+                        <a
                           href="#apply"
                           className="text-xs font-bold text-purple-700 hover:text-yellow-600 transition"
                         >
@@ -385,8 +382,7 @@ export default function AdmissionsPage() {
             through every step of the process.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            {/* ✅ Fix 4 — <a tag missing */}
-            
+            <a
               href="#apply"
               className="inline-block bg-gray-900 text-white px-8 py-3.5 font-bold rounded-lg hover:bg-gray-800 transition text-sm md:text-base"
             >
